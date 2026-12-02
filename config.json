@@ -89,9 +89,11 @@
 
   "word_age": {"enabled": true, "time_range": "past_5_years", "new_days": 180},
 
-  "markets": {"enabled": true, "codes": ["US", "DE", "FR", "JP"], "difficulty": true, "top_region": true},
+  "markets": {"enabled": true, "codes": ["US", "DE", "FR", "JP"], "difficulty": true, "top_region": true,
+              "locations": {}},
 
-  "serp_shape": {"enabled": true, "location_code": 2840, "language_code": "en", "device": "desktop"},
+  "serp_shape": {"enabled": true, "location_code": 2840, "language_code": "en", "device": "desktop",
+                 "platforms": ["github.com", "medium.com", "sites.google.com", "*.github.io", "reddit.com", "youtube.com", "wikipedia.org"]},
 
   "yours": {"enabled": true, "domains": ["largemi.com"], "days": 28},
 
